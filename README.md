@@ -18,7 +18,7 @@ or by modification date — with a preview mode so nothing moves until you say s
 Requires [Rust](https://rustup.rs):
 
 ```sh
-git clone https://github.com/<you>/tidy.git
+git clone https://github.com/daniellejamesgadi19-pixel/tidy.git
 cd tidy
 cargo install --path .
 ```
